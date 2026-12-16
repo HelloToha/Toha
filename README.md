@@ -12,9 +12,6 @@
   <a href="https://type-lab.netlify.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Type%20Lab-0A7EA4?style=for-the-badge" alt="Type Lab demo" />
   </a>
-  <a href="https://linksnip.base44.app/">
-    <img src="https://img.shields.io/badge/Live%20Demo-LinkSnip-6C4CE3?style=for-the-badge" alt="LinkSnip demo" />
-  </a>
   <a href="https://wanderlytrip.base44.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Wanderly-2E8B75?style=for-the-badge" alt="Wanderly demo" />
   </a>
@@ -40,7 +37,6 @@ I'm a student from Bangladesh interested in technology, problem-solving, and bus
 | Project | Description | Links |
 | --- | --- | --- |
 | **Type Lab** | A web-based typing practice experience | [Live demo](https://type-lab.netlify.app/) |
-| **LinkSnip** | A link utility project | [Live demo](https://linksnip.base44.app/) · [GitHub repository](https://github.com/HelloToha/Linksnip) |
 | **Wanderly** | An AI-powered trip planner | [Live demo](https://wanderlytrip.base44.app/) |
 | **TaskFlow** | A task management app | [Live demo](https://get-taskflow.base44.app/) |
 | **CoreQuote** | A quote-focused web project | [Live demo](https://corequote.netlify.app/) |
